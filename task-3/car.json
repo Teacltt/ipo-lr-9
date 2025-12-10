@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1",
+        "name":"Aurus Comendant",
+        "manufacturer":"Aurus Motors",
+        "is_petrol":true,
+        "tank_volume":"90 литров"
+    }, 
+    { 
+        "id": "2",
+        "name":"BMW XM",
+        "manufacturer":"BMW",
+        "is_petrol":true,
+        "tank_volume":"69 литров"
+    },
+    {
+        "id": "3",
+        "name":"Taos",
+        "manufacturer":"Volkswagen",
+        "is_petrol":true,
+        "tank_volume":"50-55 литров"
+    }
+]
